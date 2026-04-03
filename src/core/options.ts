@@ -5,7 +5,7 @@ export const defaultOptions: CsrfOptions = {
   cookieName: 'csrfToken',
   cookieOptions: {
     httpOnly: true,
-    secure: process.env.NODE_ENV === 'production',
+    secure: false,
     maxAge: 3600000, 
   },
   tokenLength: 24, 

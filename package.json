@@ -1,6 +1,6 @@
 {
   "name": "sofi-csrf",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Fast, fully-typed, and framework-agnostic CSRF protection library for Node.js. Works with Express and Hono.",
   "main": "dist/index.js",
   "files": [

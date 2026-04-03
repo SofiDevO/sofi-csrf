@@ -117,7 +117,7 @@ Below is the exhaustive list of options you can configure:
 | `cookieName` | `string` | `'csrfToken'` | The name of the cookie where the generated token is stored. |
 | `tokenLength` | `number` | `24` | Cryptographic byte length for generation (produces a 48 hexadecimal character string). |
 | `cookieOptions.httpOnly` | `boolean` | `true` | Prevents client-side scripts from accessing the cookie via `document.cookie`. |
-| `cookieOptions.secure` | `boolean` | `process.env.NODE_ENV === 'production'` | Whether to ensure the cookie is only sent over HTTPS. |
+| `cookieOptions.secure` | `boolean` | `false` | Whether to ensure the cookie is only sent over HTTPS (Highly recommended to set to `true` in production). |
 | `cookieOptions.maxAge` | `number` | `3600000` (1 hour) | Expiration time for the cookie in milliseconds. |
 
 ---
