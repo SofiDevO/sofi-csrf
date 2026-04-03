@@ -1,0 +1,27 @@
+# Dependencias
+node_modules/
+
+# Archivos de la compilación de TypeScript
+dist/
+build/
+
+# Logs de NPM y reportes de cobertura (tests)
+logs
+*.log
+npm-debug.log*
+coverage/
+.nyc_output/
+
+# Variables de Entorno (nunca subirlas, aunque aquí no las usas de momento)
+.env
+.env.local
+.env.*.local
+
+# Archivos propios de Sistemas Operativos
+.DS_Store
+Thumbs.db
+
+# Configuración y caché de los editores y linters
+.vscode/
+.idea/
+.eslintcache
